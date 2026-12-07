@@ -1,3 +1,4 @@
-Item: jv nb'joa, Amount: 45453.0, Type: jdnb'joabna
-Item: jv nb'joa, Amount: 45453.0, Type: jdnb'joabna
-Item: jv nb'joa, Amount: 45453.0, Type: jdnb'joabna
+Item: Sweets, Amount: 4000.0, Type: expense
+Item: Sweets, Amount: 4000.0, Type: expense
+Item: Eba, Amount: 4500.0, Type: expense
+Item: Garri, Amount: 4543.0, Type: income
